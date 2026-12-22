@@ -1,5 +1,14 @@
 # Multi-Dimensional Bisection Method (MDBM) - Matlab Documentation
 
+> ## This version is no longer maintained. Please use the new version!
+>
+> **New version: [MDBM: implicit curves, surfaces and regions, adaptive (File Exchange 185614)](https://www.mathworks.com/matlabcentral/fileexchange/185614-mdbm-implicit-curves-surfaces-and-regions-adaptive-julia-based)**
+>
+> - It is faster, refines to a given error tolerance, and works with any number of parameters, with constraints, regions and periodic parameters. It runs in [Julia](https://julialang.org/install) (free), called from MATLAB R2021b or newer.
+> - Without Julia: its reduced version `mdbm.NativeProblem` runs in MATLAB alone (one to four parameters, uniform refinement). It was 8-22 times faster than the code on this page in our tests.
+> - The functions are called differently, see the examples of the new version. Both versions can be on the path at the same time.
+> - Source code and documentation: [MultiDimensionalBisectionMethod.jl](https://github.com/bachrathyd/MultiDimensionalBisectionMethod.jl)
+
 **MDBM** is an efficient and robust root-finding algorithm for determining high-dimensional submanifolds of the roots of implicit non-linear equation systems.
 
 [![CC BY-NC-ND 2.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%202.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/2.0/)
